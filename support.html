@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>サポート — ウタエバ</title>
+<style>
+  :root {
+    --neon-orange: #ff8c1a;
+    --neon-purple: #b96be0;
+    --bg: #0a0a0a;
+    --card: rgba(255, 255, 255, 0.03);
+    --border: rgba(255, 140, 26, 0.4);
+    --text: #ffffff;
+    --text-dim: rgba(255, 255, 255, 0.65);
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', 'Hiragino Kaku Gothic ProN', sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.8;
+    min-height: 100vh;
+  }
+  .container { max-width: 720px; margin: 0 auto; padding: 60px 24px; }
+  h1 {
+    font-size: 32px;
+    font-weight: 900;
+    color: var(--neon-orange);
+    text-shadow: 0 0 8px rgba(255, 140, 26, 0.6);
+    margin-bottom: 8px;
+  }
+  .subtitle {
+    color: var(--text-dim);
+    font-size: 14px;
+    margin-bottom: 40px;
+  }
+  h2 {
+    font-size: 20px;
+    font-weight: 800;
+    color: var(--neon-orange);
+    margin: 40px 0 16px;
+    border-bottom: 1px solid var(--border);
+    padding-bottom: 8px;
+  }
+  h3 {
+    font-size: 16px;
+    font-weight: 700;
+    color: var(--text);
+    margin: 24px 0 8px;
+  }
+  p { margin-bottom: 12px; color: var(--text-dim); }
+  a { color: var(--neon-purple); }
+  .contact-box {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 24px;
+    margin: 24px 0;
+  }
+  code {
+    background: rgba(255, 140, 26, 0.1);
+    color: var(--neon-orange);
+    padding: 2px 8px;
+    border-radius: 4px;
+    font-family: 'SF Mono', Menlo, monospace;
+    font-size: 0.9em;
+  }
+  footer {
+    margin-top: 60px;
+    padding-top: 24px;
+    border-top: 1px solid rgba(255, 255, 255, 0.08);
+    text-align: center;
+    font-size: 13px;
+    color: var(--text-dim);
+  }
+  footer a { margin: 0 12px; text-decoration: none; }
+  footer a:hover { text-decoration: underline; }
+</style>
+</head>
+<body>
+
+<div class="container">
+
+  <h1>サポート</h1>
+  <p class="subtitle">ウタエバ — お問い合わせとよくある質問</p>
+
+  <div class="contact-box">
+    <h3 style="margin-top: 0;">お問い合わせ</h3>
+    <p>ご質問・不具合報告・機能リクエストは下記メールアドレスまでお送りください。</p>
+    <p>📧 <a href="mailto:chothabu.dev@gmail.com">chothabu.dev@gmail.com</a></p>
+    <p>件名に「ウタエバ:」を付けていただけるとスムーズです。可能な限り迅速に返信いたします (個人開発のため数日お待たせする場合があります)。</p>
+  </div>
+
+  <h2>よくある質問</h2>
+
+  <h3>Q. 履歴が表示されません</h3>
+  <p>履歴機能は Apple Music の再生履歴を取得して表示します。設定アプリから <code>設定 → ウタエバ → メディアと Apple Music</code> でアクセスを許可してください。Apple Music を契約していない場合や、再生履歴が無い場合は表示されません。</p>
+
+  <h3>Q. 持ち歌の登録に Apple Music は必須ですか</h3>
+  <p>必須ではありません。初期セットアップ画面で「手動で選ぶ」を選択すれば、内蔵のデータベースから持ち歌を選んで登録できます。Apple Music 連携を選んだ場合はヘビロテ曲が自動で追加されます。</p>
+
+  <h3>Q. カラオケキャラ診断はどう決まりますか</h3>
+  <p>履歴の最新 50 曲をジャンル分類し、最も多いジャンルに対応する 12 キャラクターのうち 1 人を表示します。曲のテンポ・エネルギー・ムード・歌詞テーマから総合判定しています。</p>
+
+  <h3>Q. 持ち歌や設定をリセットしたい</h3>
+  <p>設定タブの「すべてのデータを削除」をタップすると、持ち歌・練習曲・履歴・年齢/性別を含めたすべての保存データが消去されます。アプリを削除しても全データは消えます。</p>
+
+  <h3>Q. データはどこに保存されていますか</h3>
+  <p>すべての持ち歌・練習曲・年齢・性別の情報は端末内 (UserDefaults) のみに保存されます。外部サーバーには送信されません。詳細は<a href="privacy.html">プライバシーポリシー</a>をご覧ください。</p>
+
+  <h3>Q. 広告を消したいです</h3>
+  <p>現バージョンは無料 (広告サポート) のみのご提供です。今後の有料版で対応を検討しています。</p>
+
+  <h3>Q. データベースに歌いたい曲がありません</h3>
+  <p>現在 4,700 曲以上を収録していますが、全曲を網羅しているわけではありません。今後のアップデートで追加していきます。リクエストはお問い合わせ先までどうぞ。</p>
+
+</div>
+
+<footer>
+  <a href="index.html">ホーム</a>
+  <a href="privacy.html">プライバシーポリシー</a>
+  <p style="margin-top: 16px;">© 2026 chothabu</p>
+</footer>
+
+</body>
+</html>
